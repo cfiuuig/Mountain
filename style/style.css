@@ -1,0 +1,213 @@
+@import url(fonts.css);
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "ShareTechMono", sans-serif;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: #242424;
+}
+
+body {
+    background: #FBFBFB;
+}
+
+.container {
+    max-width: 1354px;
+    width: 100%;
+    height: 100%;
+    padding: 0 166px;
+    margin: 0 auto;
+}
+
+.header {
+    border: 1px solid #242424;
+    background: white;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    align-items: center;
+}
+
+.header__nav-list {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+}
+
+.header__nav-item {
+    font-weight: 400;
+    font-size: 20px;
+    padding-bottom: 1px;
+
+}
+
+.header__nav-item.line {
+    border-bottom: 2px solid #242424;
+}
+
+.header__nav-btn {
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    border: 1px solid #000000;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+
+.sky {
+    background: url(../img/BgSky.png) no-repeat center bottom / cover;
+    height: 666px;
+}
+
+.sky__wrap {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+}
+
+.sky__title {
+    font-weight: 400;
+    font-size: 80px;
+    margin-top: 346px;
+}
+
+.sky__btn {
+    font-weight: 400;
+    font-size: 24px;
+    width: 263px;
+    height: 60px;
+    background: transparent;
+    border: 2px solid #242424;
+    cursor: pointer;
+    margin: 0 auto;
+}
+
+.about {
+    margin: 80px 0 140px;
+}
+
+.about__list {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.about__item {
+    display: flex;
+    gap: 20px;
+}
+
+.about__image img {
+    width: 100%;
+    max-width: 638px;
+}
+
+.about__item-title {
+    font-weight: 400;
+    font-size: 40px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.about__line {
+    display: block;
+    width: 168px;
+    height: 2px;
+    background: #242424;
+}
+
+.about__item-desk_group {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.about__item-desk {
+    font-weight: 400;
+    font-size: 20px;
+    width: 452px;
+}
+
+.about__text {
+    width: 546px;
+}
+
+.about__item-btn {
+    margin-right: 302px;
+}
+
+
+.footer {
+    background: #FBFBFB;
+    border: 1px solid #242424;
+}
+
+.footer__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.newsletter__title {
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.newsletter__desk {
+    font-weight: 400;
+    font-size: 16px;
+    width: 268px;
+}
+
+.number {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+
+}
+
+.contacts__number {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.contacts__number::before {
+    content: "";
+    width: 4px;
+    height: 4px;
+    background: #242424;
+    flex-shrink: 0;
+    display: block;
+}
+
+.contacts__number-link {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+
+.follow__list {
+    display: flex;
+    gap: 42px;
+}
