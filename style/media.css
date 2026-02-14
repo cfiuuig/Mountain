@@ -1,4 +1,115 @@
-@media screen and (max-width:1318px) {
+@media screen and (max-width:1340px) {
+    .about__item {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+
+    }
+
+    .about__img {
+        order: -1;
+    }
+}
+
+@media screen and (max-width:1230px) {
+    .footer__nav {
+        flex-direction: column;
+        gap: 40px;
+        justify-content: center;
+    }
+
+    .newsletter {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:944px) {
+    .burger {
+        display: block;
+        flex-direction: column;
+        width: clamp(0.75rem, -0.5rem + 6.25vw, 1.375rem);
+        height: clamp(0.75rem, -0.25rem + 5vw, 1.25rem);
+        position: relative;
+        cursor: pointer;
+    }
+
+    .burger span {
+        position: absolute;
+        width: 100%;
+        height: clamp(0.125rem, 0.63vw, 0.188rem);
+        background: #242424;
+        left: 0;
+        transition: 0.3s;
+        border: 10px;
+    }
+
+    .burger span:nth-child(1) {
+        top: clamp(-0.125rem, -0.375rem + 1.25vw, 0rem);
+    }
+
+    .burger span:nth-child(2) {
+        top: clamp(0.25rem, -0.25rem + 2.5vw, 0.5rem);
+    }
+
+    .burger span:nth-child(3) {
+        top: clamp(0.625rem, -0.125rem + 3.75vw, 1rem);
+    }
+
+    #burger-toggle:checked+.burger span:nth-child(1) {
+        transform: rotate(45deg);
+        top: 8px;
+    }
+
+    #burger-toggle:checked+.burger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    #burger-toggle:checked+.burger span:nth-child(3) {
+        transform: rotate(-45deg);
+        top: 8px;
+    }
+
+    .menu-mobile {
+        display: none;
+        gap: clamp(0.5rem, -1rem + 7.5vw, 1.25rem);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #FFFFFF;
+        border-bottom: 1px solid #242424;
+        margin: 0 auto;
+        padding: 10px;
+        max-width: 946px;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+
+    }
 
     
+    #burger-toggle:checked~.menu-mobile {
+        display: flex;
+    }
+    
+    .header__nav-list,
+    .header__nav-btn {
+        display: none;
+    }
+    
+    .mobile{
+        display: block;
+    }
+}
+
+@media screen and (max-width:464px) {
+.header__nav{
+    flex-direction: column;
+    gap: 20px;
+    padding: 12px;
+}
+
+.menu-mobile {
+    top: 104px;
+}
 }

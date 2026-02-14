@@ -18,7 +18,7 @@ body {
     max-width: 1354px;
     width: 100%;
     height: 100%;
-    padding: 0 166px;
+    padding: 0 15px;
     margin: 0 auto;
 }
 
@@ -30,7 +30,7 @@ body {
 .header__nav {
     display: flex;
     justify-content: space-between;
-    padding-top: 10px;
+    padding: 10px;
     align-items: center;
 }
 
@@ -38,6 +38,12 @@ body {
     display: flex;
     gap: 80px;
     align-items: center;
+}
+
+.burger,
+#burger-toggle,
+.menu-mobile {
+    display: none;
 }
 
 .header__nav-item {
@@ -65,31 +71,33 @@ body {
 
 .sky {
     background: url(../img/BgSky.png) no-repeat center bottom / cover;
-    height: 666px;
+    width: 100%;
+    height: clamp(17.25rem, 9.706rem + 37.72vw, 41.625rem);
 }
 
 .sky__wrap {
     display: flex;
     flex-direction: column;
-    text-align: center;
+    justify-content: end;
+    align-items: center;
     gap: 40px;
+    padding: 66px 0;
 }
 
 .sky__title {
     font-weight: 400;
-    font-size: 80px;
-    margin-top: 346px;
+    font-size: clamp(1.625rem, 0.581rem + 5.22vw, 5rem);
 }
 
-.sky__btn {
+.sky__btn,
+.about__item-btn {
     font-weight: 400;
-    font-size: 24px;
-    width: 263px;
-    height: 60px;
+    font-size: clamp(0.875rem, 0.682rem + 0.97vw, 1.5rem);
+    width: clamp(6.875rem, 3.896rem + 14.89vw, 16.5rem);
+    height: clamp(2.25rem, 1.786rem + 2.32vw, 3.75rem);
     background: transparent;
     border: 2px solid #242424;
     cursor: pointer;
-    margin: 0 auto;
 }
 
 .about {
@@ -107,25 +115,27 @@ body {
     gap: 20px;
 }
 
-.about__image img {
+.about__img img {
+    max-width: 544px;
+    min-width: 260px;
     width: 100%;
-    max-width: 638px;
 }
 
 .about__item-title {
     font-weight: 400;
-    font-size: 40px;
+    font-size: clamp(1.25rem, 0.863rem + 1.93vw, 2.5rem);
     margin-bottom: 20px;
     display: flex;
     align-items: center;
     gap: 16px;
 }
 
-.about__line {
-    display: block;
-    width: 168px;
-    height: 2px;
+.about__item-title::after {
+    content: '';
     background: #242424;
+    width: 28%;
+    height: 2px;
+    position: relative;
 }
 
 .about__item-desk_group {
@@ -136,18 +146,10 @@ body {
 
 .about__item-desk {
     font-weight: 400;
-    font-size: 20px;
-    width: 452px;
+    font-size: clamp(0.875rem, 0.759rem + 0.58vw, 1.25rem);
+    max-width: 452px;
+    min-width: 230px;
 }
-
-.about__text {
-    width: 546px;
-}
-
-.about__item-btn {
-    margin-right: 302px;
-}
-
 
 .footer {
     background: #FBFBFB;
